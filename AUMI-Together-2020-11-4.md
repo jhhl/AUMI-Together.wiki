@@ -1,3 +1,5 @@
+# **AUMI TOGEHTER PROPOSAL**
+
 Over the years, AUMI has proved a useful tool for allowing people to improvise music together in groups whatever their abilities. But now as people are more isolated, there's a need for AUMI players to play together telematically. It's appropriate that Dr. Oliveros was passionate about both AUMI and telematic performances! 
 The complicated nature of getting a musical performance together using conferencing software, combined with the need to set up AUMI for its players and organize the improvisation session points out the need for a new kind of software to accommodate this practice.
 
