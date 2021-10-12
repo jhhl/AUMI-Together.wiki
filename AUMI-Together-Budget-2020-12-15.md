@@ -48,7 +48,7 @@ Prototyping: to insure accessibility, responsiveness, error paths, security
 * --- roughly 20 weeks, $50/hr : $40,000.00 
 
 ### Operational phase:
- after initial release, these expenses will be ongoing. Some  fees can be prepaid for a number of years. It's good to plan for 5-10 initial years for estimation purposes.
+After initial release, these expenses will be ongoing. Some  fees can be prepaid for a number of years. It's good to plan for 5-10 initial years for estimation purposes.
 * designing, planning, and releasing new versions,
 * ongoing usage fees for the servers and code licenses, 
 * new translations, 
