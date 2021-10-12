@@ -19,15 +19,19 @@ AUMI uses video motion tracking to play sounds, so that people who have little v
 * An advantage of developing AUMI Together as a Web App is that much software that can be used to manage and implement it is available as open source software and free or low-cost internet services that can be scaled as the need arises. Similarly, programers and interface designers are more likely to be found for web app development than for native platforms.
 
 ## Budget Estimate
+
 The costs for developing this app can be roughly split into three categories:
 
-* **Physical and networked resources acquisition**: This is generally done once, but may be revisited because service providers may change their functions or new services may be better suited to use for the project.
+###  Physical and networked resources acquisition:
+
+ This is generally done once, but may be revisited because service providers may change their functions or new services may be better suited to use for the project.
 new hardware to develop with, 
 * Choosing and setting up web servers for assets and inter-app communication, 
 establishing domain names and security certificates.
 *  --- $1,000.00 
 
-* **Design and coding phase**: The effort to establish the initial version of the app, and a process for updating it. This phase can be considered complete when the first version of the web app is available to the general public.
+### Design and coding phase:
+ The effort to establish the initial version of the app, and a process for updating it. This phase can be considered complete when the first version of the web app is available to the general public.
 * Designing UX and UI, for an explanatory website and the web app itself
 * Backend work: designing server APIs and associated doc and testing 
 Prototyping: to insure accessibility, responsiveness, error paths, security
@@ -43,7 +47,8 @@ Prototyping: to insure accessibility, responsiveness, error paths, security
 * Creating training materials 
 * --- roughly 20 weeks, $50/hr : $40,000.00 
 
-* **Operational phase**: after initial release, these expenses will be ongoing. Some  fees can be prepaid for a number of years. It's good to plan for 5-10 initial years for estimation purposes.
+### Operational phase:
+ after initial release, these expenses will be ongoing. Some  fees can be prepaid for a number of years. It's good to plan for 5-10 initial years for estimation purposes.
 * designing, planning, and releasing new versions,
 * ongoing usage fees for the servers and code licenses, 
 * new translations, 
