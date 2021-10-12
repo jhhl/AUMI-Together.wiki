@@ -19,32 +19,37 @@ AUMI uses video motion tracking to play sounds, so that people who have little v
 * An advantage of developing AUMI Together as a Web App is that much software that can be used to manage and implement it is available as open source software and free or low-cost internet services that can be scaled as the need arises. Similarly, programers and interface designers are more likely to be found for web app development than for native platforms.
 
 ## Budget Estimate
-* The costs for developing this app can be roughly split into three categories:
+The costs for developing this app can be roughly split into three categories:
 
-Physical and networked resources acquisition: This is generally done once, but may be revisited because service providers may change their functions or new services may be better suited to use for the project.
+* **Physical and networked resources acquisition**: This is generally done once, but may be revisited because service providers may change their functions or new services may be better suited to use for the project.
 new hardware to develop with, 
-choosing and setting up web servers for assets and inter-app communication, 
-establishing domain names and security certificates. --- $1,000.00 
-Design and coding phase: The effort to establish the initial version of the app, and a process for updating it. This phase can be considered complete when the first version of the web app is available to the general public.
-Designing UX and UI, for an explanatory website and the web app itself
-Backend work: designing server APIs and associated doc and testing 
+* Choosing and setting up web servers for assets and inter-app communication, 
+establishing domain names and security certificates.
+*  --- $1,000.00 
+
+* **Design and coding phase**: The effort to establish the initial version of the app, and a process for updating it. This phase can be considered complete when the first version of the web app is available to the general public.
+* Designing UX and UI, for an explanatory website and the web app itself
+* Backend work: designing server APIs and associated doc and testing 
 Prototyping: to insure accessibility, responsiveness, error paths, security
-Testing: goes hand-in-hand with coding and precedes it
-Coding: designed as feature stories
-Documentation: both internal and user documentation, localized and in online and printable form
-Legal consulting: for privacy statements and third party requirements
-Source Code Management: combined with issue tracking and version tracking.
-Automated testing and continuous integration setup, 
-Human Resources: coordinating consultant hires, beta testers
-Release schedule management: deciding how to roll out features that may be in development
-Creating Marketing assets for branding, and advertising
-Creating training materials --- roughly 20 weeks, $50/hr : $40,000.00 
-Operational phase: after initial release, these expenses will be ongoing. Some  fees can be prepaid for a number of years. It's good to plan for 5-10 initial years for estimation purposes.
-designing, planning, and releasing new versions,
-ongoing usage fees for the servers and code licenses, 
-new translations, 
-regular maintenance of the current version: bug fixes and adaptation to third party api changes
-marketing, publicity, advertising, online presence
-training and seminars --- 5-10 weeks, $10,000-$20,000 / year
+* Testing: goes hand-in-hand with coding and precedes it
+* Coding: designed as feature stories
+* Documentation: both internal and user documentation, localized and in online and printable form
+* Legal consulting: for privacy statements and third party requirements
+* Source Code Management: combined with issue tracking and version tracking.
+* Automated testing and continuous integration setup, 
+* Human Resources: coordinating consultant hires, beta testers
+* Release schedule management: deciding how to roll out features that may be in development
+* Creating Marketing assets for branding, and advertising
+* Creating training materials 
+* --- roughly 20 weeks, $50/hr : $40,000.00 
+
+* **Operational phase**: after initial release, these expenses will be ongoing. Some  fees can be prepaid for a number of years. It's good to plan for 5-10 initial years for estimation purposes.
+* designing, planning, and releasing new versions,
+* ongoing usage fees for the servers and code licenses, 
+* new translations, 
+* regular maintenance of the current version: bug fixes and adaptation to third party api changes
+* marketing, publicity, advertising, online presence
+* training and seminars
+*  --- 5-10 weeks, $10,000-$20,000 / year
 
 While there are no plans for a paywall, subscriptions, or other fees associated with AUMI Together's usage, it might be possible to include a link for voluntary support of the app's development. 
