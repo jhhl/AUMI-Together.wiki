@@ -3,5 +3,6 @@
 * [[Descriptions and Documents|Documents]]
 * [[Organizing a timeline| Timeline]]
 * [[Rensselaer Actions|Rensselaer]]
-* [[Media andBanding|Media]]
+* [[Media and Branding|Media]]
+* [[Technology outline]]
 
