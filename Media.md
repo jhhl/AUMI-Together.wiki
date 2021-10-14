@@ -8,5 +8,11 @@
 * Official Yellow (Egg) is #F38A00 diffuse #FFDA00 specular #FFD960
 * eight pointed star
 
-# Taglines
+
+# Names / Taglines
+The actual name for this has not been settled. Although I like AUMI Together, it's not really English.
+
 * Adaptive Use Musical Instrument : browser based networked musical improvisation for every body.
+* Networked Adaptive Use Musical Instrument (NAUMI)
+* Community Adaptive Use Musical Instrument (CAUMI)
+* Adaptive Use Musical Instrument Together (AUMIT)
