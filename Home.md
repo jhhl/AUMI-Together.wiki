@@ -1,7 +1,7 @@
 # AUMI TOGETHER
 
 * [[Descriptions and Documents|Documents]]
-* [[Organizing a timeline| Timeline]]
+* [[Development Timeline| Timeline]]
 * [[Rensselaer Actions|Rensselaer]]
 * [[Personnel and Contacts|Personnel]]
 * [[Media and Branding|Media]]
