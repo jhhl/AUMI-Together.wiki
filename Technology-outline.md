@@ -1,11 +1,11 @@
 The AUMI engine itself is:
 
-- a standard for setups [ json]
-- standards for samples
+- a standard for setups [ json] [[Setups object]]
+- standards for instruments [[Instruments object]]
 - - AUMI Sings-like attack - sustain (loop/grain) - release
 - - possible round robining of them
 - - compatible with .sfz, might use "all attack" , or "all release" to play one shots
-- standards for "layout"
+- standards for "layout" [[layout object]]
 - - layout is a collection of quads registered with the instrument
 - - - a quad has its coordinates, state colors and/or state images, associated sound (but not sample),
  quad code that defines behavior * hard to know if this data should be static or in a configuration script *
