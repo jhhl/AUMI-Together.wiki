@@ -1,6 +1,6 @@
 # Technology Philosophy
 
-AUMI Together is leveraging the 15 or so years of AUMI experience and idea, combined with modern advances in computer and internet tech to accommodate the widest pool of AUMI participants. This is at a high level; follow links to Wiki pages with specifics as they are implemented. 
+AUMI Together is leveraging the 15 or so years of AUMI experience and ideas, combined with modern advances in computer and internet tech to accommodate the widest pool of AUMI participants. This is at a high level; follow links to Wiki pages with specifics as they are implemented. 
 
 As a side effect, Technologies and standards used , adapted, and created to make AUMI Together happen could also be used for other projects, such as talk boards, messaging systems, etc.
  
