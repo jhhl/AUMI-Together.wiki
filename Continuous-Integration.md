@@ -1,8 +1,9 @@
 ### Continuous Integration
 
 - Jenkins: 
-```
 [Jenkins web page](https://www.jenkins.io)
+
+```
 Jenkins can be installed using the Homebrew package manager. Homebrew formula: jenkins-lts This is a package supported by a third party which may be not as frequently updated as packages supported by the Jenkins project directly.
 
 Sample commands:
