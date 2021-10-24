@@ -45,6 +45,71 @@ The AUMI engine itself is:
 - selector for Setups
 - selector for Session Control
 
+## Camera Module
+- video source choices
+- - cameras and virtual cameras
+- - - virtual cameras could include networked video sources and generated sources
+- - - camera and resolution choices
+- - video files and gifs, not just for testing, but mostly for that!
+- affine processing, clipping
+- contrast, saturation, hue
+- presentation transforms: letterboxing, fitting
+### possible Tracker video transformations
+- plate registration and subtraction
+- tracker region of interest: screen sees all video, tracker only sees ROI, which MAY actually track content
+- "center is interesting" blur edges
+
+## Layout "Looks" Engine
+Macros can lay out areas which can then be manually moved and sized. Setups store the complete customized parms for each area
+- sound areas are quads(with bound boxes)
+- layout uses "macros" and also manual layout
+- each macro maps the sound order to sound areas
+- layout form macros are:
+- - horizontal
+- - vertical
+- - circular (now using quads)
+- - grid
+- - semi circle
+- - spiral
+- - bullseye
+- - triangles in a hex grid
+- - penrose tiles
+- layout sound area qualities
+- - selected and unselected variants
+- - even and odd variants
+- - color
+- - edge width
+- - edge color
+- - POSSIBLE imagery:
+- - - full color+alpha OR template to be colored
+- - - image mapped to inner bound box OR warped with quad. 
+- - padding width
+- melodics understand the form macros:
+- - color, edge color, and edge width use even only, even and odd by "octave", even and odd by note
+- - sound order now understands "octaves"
+- manual placement:
+- - multi select for transformations
+- - - affine
+- - - quad edge placement
+
+## Sound order (organization) this is an ordered set of sound resources into "slots"
+- now has a concept of sound pool and effective ordering, 
+- sound POOL may be "silences" that are used for MIDI
+- - POSSIBLE image for each sound [see: layout]
+- - image could be pixel or svg vector?
+- - POSSIBLE: melodic sound pool generates missing 12EDO notes. that might actually be part of an instrument builder.
+- a slot is associated with a MIDI Note [which might actually be extended beyond 0-127]
+- can import from multiple sound sources
+- POSSIBLE image for each sound or slot [see: layout]
+- - image could be pixel or svg vector?
+- - AUMI Instrument, uses naming conventions and metadata to understand it
+- - Sforzando
+- manually ordered
+- duplicated
+- not in this scale
+- ordered with scale-building macros, taking base note and scale type.
+- POSSIBLE volume and pan
+
 
 ***
 Wiki Links:
