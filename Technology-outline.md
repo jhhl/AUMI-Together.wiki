@@ -5,7 +5,7 @@ The AUMI engine itself is:
 - - AUMI Sings-like attack - sustain (loop/grain) - release
 - - possible round robining of them
 - - compatible with .sfz, might use "all attack" , or "all release" to play one shots
-- standards for "layout" [[layout object]]
+- standards for "layout" [[Layout object]]
 - - layout is a collection of quads registered with the instrument
 - - - a quad has its coordinates, state colors and/or state images, associated sound (but not sample),
  quad code that defines behavior * hard to know if this data should be static or in a configuration script *
@@ -45,7 +45,7 @@ The AUMI engine itself is:
 - selector for Setups
 - selector for Session Control
 
-## Camera Module
+## Camera Module [[Camera object]]
 - video source choices
 - - cameras and virtual cameras
 - - - virtual cameras could include networked video sources and generated sources
@@ -59,7 +59,7 @@ The AUMI engine itself is:
 - tracker region of interest: screen sees all video, tracker only sees ROI, which MAY actually track content
 - "center is interesting" blur edges
 
-## Layout "Looks" Engine
+## Layout "Looks" Engine [[Looks object]]
 Macros can lay out areas which can then be manually moved and sized. Setups store the complete customized parms for each area
 - sound areas are quads(with bound boxes)
 - layout uses "macros" and also manual layout
@@ -74,6 +74,7 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - - bullseye
 - - triangles in a hex grid
 - - penrose tiles
+- - diatonic overlay
 - layout sound area qualities
 - - selected and unselected variants
 - - even and odd variants
@@ -92,14 +93,15 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - - - affine
 - - - quad edge placement
 
-## Sound order (organization) this is an ordered set of sound resources into "slots"
+## Sound order (organization) [[SoundOrder object]]
+-  this is an ordered set of sound resources into "slots"
 - now has a concept of sound pool and serially ordered slots, 
-- **POOLS**:
+- **POOLS**: [[SoundPool object]]
 - sound POOL may be "silences" that are used for MIDI
 - - POSSIBLE image for each sound [see: layout]
 - - image could be pixel or svg vector?
 - - POSSIBLE: melodic sound pool generates missing 12EDO notes. that might actually be part of an instrument builder.
-- **SLOTS:**
+- **SLOTS:** [[SoundSlot object]]
 - a slot is associated with a MIDI Note [which might actually be extended beyond 0-127]
 - can import from multiple sound sources
 - POSSIBLE image for each sound or slot [see: layout]
@@ -107,12 +109,11 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - - AUMI Instrument, uses naming conventions and metadata to understand it
 - - Sforzando
 - manually ordered
-- Silence
+- Silence to space sound areas out
 - duplicated
 - not in this scale
 - ordered with scale-building macros, taking base note and scale type.
 - POSSIBLE volume and pan
-
 
 ***
 Wiki Links:
