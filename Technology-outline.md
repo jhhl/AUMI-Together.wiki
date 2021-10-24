@@ -93,13 +93,13 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - - - quad edge placement
 
 ## Sound order (organization) this is an ordered set of sound resources into "slots"
-- now has a concept of sound pool and effective ordering, 
+- now has a concept of sound pool and serially ordered slots, 
 - **POOLS**:
 - sound POOL may be "silences" that are used for MIDI
 - - POSSIBLE image for each sound [see: layout]
 - - image could be pixel or svg vector?
 - - POSSIBLE: melodic sound pool generates missing 12EDO notes. that might actually be part of an instrument builder.
-- **SLOTS**
+- **SLOTS:**
 - a slot is associated with a MIDI Note [which might actually be extended beyond 0-127]
 - can import from multiple sound sources
 - POSSIBLE image for each sound or slot [see: layout]
