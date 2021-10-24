@@ -94,10 +94,12 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 
 ## Sound order (organization) this is an ordered set of sound resources into "slots"
 - now has a concept of sound pool and effective ordering, 
+- **POOLS**:
 - sound POOL may be "silences" that are used for MIDI
 - - POSSIBLE image for each sound [see: layout]
 - - image could be pixel or svg vector?
 - - POSSIBLE: melodic sound pool generates missing 12EDO notes. that might actually be part of an instrument builder.
+- **SLOTS**
 - a slot is associated with a MIDI Note [which might actually be extended beyond 0-127]
 - can import from multiple sound sources
 - POSSIBLE image for each sound or slot [see: layout]
@@ -105,6 +107,7 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - - AUMI Instrument, uses naming conventions and metadata to understand it
 - - Sforzando
 - manually ordered
+- Silence
 - duplicated
 - not in this scale
 - ordered with scale-building macros, taking base note and scale type.
