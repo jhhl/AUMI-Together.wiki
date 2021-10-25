@@ -1,11 +1,14 @@
 The AUMI engine itself is:
 
-- a standard for setups [ json] [[Setups object]]
-- standards for instruments [[Instruments object]]
+- a standard for setups [ json] \
+[[Setups object]]
+- standards for instruments \
+[[Instruments object]]
 - - AUMI Sings-like attack - sustain (loop/grain) - release
 - - possible round robining of them
 - - compatible with .sfz, might use "all attack" , or "all release" to play one shots
-- standards for "layout" [[Layout object]]
+- standards for "layout" \
+[[Layout object]]
 - - layout is a collection of quads registered with the instrument
 - - - a quad has its coordinates, state colors and/or state images, associated sound (but not sample),
  quad code that defines behavior * hard to know if this data should be static or in a configuration script *
@@ -45,7 +48,9 @@ The AUMI engine itself is:
 - selector for Setups
 - selector for Session Control
 
-## Camera Module [[Camera object]]
+## Camera Module
+[[Camera object]]
+
 - video source choices
 - - cameras and virtual cameras
 - - - virtual cameras could include networked video sources and generated sources
@@ -59,8 +64,11 @@ The AUMI engine itself is:
 - tracker region of interest: screen sees all video, tracker only sees ROI, which MAY actually track content
 - "center is interesting" blur edges
 
-## Layout "Looks" Engine [[Looks object]]
-Macros can lay out areas which can then be manually moved and sized. Setups store the complete customized parms for each area
+## Layout "Looks" Engine
+[[Looks object]]
+
+Macros can lay out areas which can then be manually moved and sized. Setups store the complete customized parms for each area.
+
 - sound areas are quads(with bound boxes)
 - layout uses "macros" and also manual layout
 - each macro maps the sound order to sound areas
@@ -93,15 +101,19 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - - - affine
 - - - quad edge placement
 
-## Sound order (organization) [[SoundOrder object]]
+## Sound order (organization)
+[[SoundOrder object]]
+
 -  this is an ordered set of sound resources into "slots"
 - now has a concept of sound pool and serially ordered slots, 
-- **POOLS**: [[SoundPool object]]
+- **POOLS**: \
+[[SoundPool object]]
 - sound POOL may be "silences" that are used for MIDI
 - - POSSIBLE image for each sound [see: layout]
 - - image could be pixel or svg vector?
 - - POSSIBLE: melodic sound pool generates missing 12EDO notes. that might actually be part of an instrument builder.
-- **SLOTS:** [[SoundSlot object]]
+- **SLOTS:** \
+[[SoundSlot object]]
 - a slot is associated with a MIDI Note [which might actually be extended beyond 0-127]
 - can import from multiple sound sources
 - POSSIBLE image for each sound or slot [see: layout]
@@ -114,6 +126,20 @@ Macros can lay out areas which can then be manually moved and sized. Setups stor
 - not in this scale
 - ordered with scale-building macros, taking base note and scale type.
 - POSSIBLE volume and pan
+
+## Timing
+[[Timing object]]
+
+Timing is really the synthesizer action queue.
+from a gestural event, the queue actions are given times and parameters
+
+Right now, a timer goes off on Sound Per Beat, Beat per minute times and checks if there are actions scheduled for then. 
+
+Technically, a rhythm could be imagined as a chord that is played over time, but these macros are treated as different.
+They can combine to put chords into rhythms.
+
+- Rhythmic controls:
+- Chordal controls:
 
 ***
 Wiki Links:
