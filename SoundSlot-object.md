@@ -1,5 +1,7 @@
-#Sound Slot
+#Sound Item (Slot)
+
 Possible Structure
+
 ```
 {
 "midi_note": 60,
