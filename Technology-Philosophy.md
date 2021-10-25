@@ -8,6 +8,7 @@ As a side effect, Technologies and standards used , adapted, and created to make
 
 * AUMI Together can be played easily in both self-contained or networked ways.
 * Once AUMI is launched, it should be possible to play it with a reasonable default setup immediately
+* Certain features will be considered advanced and unlocked explicitly.
 * Similarly, connecting securely and privately to a networked AUMI Session should be as simple as possible.]
 * AUMI Together will be able to go in and out of a configuration mode using tracked gestures
 * Those configuration screens will be made as simple as possible.
