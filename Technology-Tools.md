@@ -1,6 +1,7 @@
 ### Technology Tools
 - [[Continuous Integration]]
 - [[Webapp testing]]
+- [[Javascript and Typescript]]
 - [[Webapp Frameworks]]
 - [[Audio Tools and Sound Libraries]]
 - [[Conference software]]
