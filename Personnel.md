@@ -6,3 +6,9 @@
 | Prof. Jonas Braasch | Rensselaer and grant admin | braasj@rpi.edu |(518) 322-1305 (cell), (518) 276-3864 (office)|||21-10-14|
 | Prof. Sherrie Tucker | AUMI Consortium | sjtucker@ku.edu |  |http://people.ku.edu/~sjtucker/home.html||21-10-14|
 
+
+***
+
+There are people who should be contacted to help with resources and advice.
+
+* Sarah Weaver: as lead for JACK Trip, can help connect with people for network synch and server redundancy and round robining techniques
