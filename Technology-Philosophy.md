@@ -9,11 +9,12 @@ As a side effect, Technologies and standards used , adapted, and created to make
 * AUMI Together can be played easily in both self-contained or networked ways.
 * Once AUMI is launched, it should be possible to play it with a reasonable default setup immediately
 * Certain features will be considered advanced and unlocked explicitly.
-* Similarly, connecting securely and privately to a networked AUMI Session should be as simple as possible.]
+* there may be several kinds of clients, optimized for technology, accessibility, or even white-labeling.
+* Similarly, connecting securely and privately to a networked AUMI Session should be as simple as possible. [[User identification]]
 * AUMI Together will be able to go in and out of a configuration mode using tracked gestures
 * Those configuration screens will be made as simple as possible.
 * AUMI should be internationalized or at least ready for I18N in its UI, tutorials, and documentation.
-* design for visual impairment: large type, high contrast
+* design for visual impairment: large type, high contrast. Use Skins [[Skins]] to customize the UI.
 * design for reading impairment: Icons, consistent coloration and selection highlighting and possibly animated feedback
 * If you identify yourself with the server, your most recent Setup will be preserved there
 
@@ -23,25 +24,25 @@ As a side effect, Technologies and standards used , adapted, and created to make
 * This should enable changes in technology and platforms. For instance, native interfaces and third party API access could be integrated into the Conferencing system. 
 * Since conferencing involves identity, privacy concerns need to be addressed and available to all. 
 * Transmissions and connectivity should be robust and expect dropouts and errors.
-* low latency and low bandwidth options should be available.
+* Low latency and low bandwidth options should be available.
 * The connectivity between users extends to sharing setups and instruments, both peer to peer as it is today and through the central connection.
 
 ## Tutorial and Documentation principles
 
-* organization of documentation should be modular in sections and adaptable for different products.
-* ideally, documentation should be available contextually
-* short videos or narrated slideshows should be part of each section
-* develop tutorial programs so materials can be presented as seminars, onsite and remotely
+* Organization of documentation should be modular in sections and adaptable for different products.
+* Ideally, documentation should be available contextually
+* Short videos or narrated slideshows should be part of each section
+* Develop tutorial programs so materials can be presented as seminars, onsite and remotely
 
 ## Development principles
 
-* source control of all client, admin, server, and third party source. Ideally, clients and servers should be able to be built with only a few stable  dependencies.
-* source control of all tutorial and branding assets
-* feature/bug tracking and scheduling
-* unit and modular testing
-* periodic technology research for new and more efficient or cost effective tech options
-* automated documentation of code, data streams, files,  and APIs
-* legal research into intellectual property
+* Source control of all client, admin, server, and third party source. Ideally, clients and servers should be able to be built with only a few stable  dependencies.
+* Source control of all tutorial and branding assets
+* Feature/bug tracking and scheduling
+* Unit and modular testing
+* Periodic technology research for new and more efficient or cost effective tech options
+* Automated documentation of code, data streams, files,  and APIs
+* Legal research into intellectual property
 
 ## Outreach principles
 
@@ -53,9 +54,9 @@ As a side effect, Technologies and standards used , adapted, and created to make
  
 ## Feedback and maintenance
 
-* establish responsibility for maintaining and paying for the server, domains, storage, third party tools
-* establish a software maintenance team with redundant skill sets
-* establish customer support and issue tracking system
+* Establish responsibility for maintaining and paying for the server, domains, storage, third party tools
+* Establish a software maintenance team with redundant skill sets
+* Establish customer support and issue tracking system
 
 ***
 
