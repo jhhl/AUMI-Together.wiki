@@ -1,9 +1,9 @@
 The AUMI engine itself is:
 
 - a standard for setups [ json] \
-[[Setups object]]
+[[Setup object]]
 - standards for instruments \
-[[Instruments object]]
+[[Instrument object]]
 - - AUMI Sings-like attack - sustain (loop/grain) - release
 - - possible round robining of them
 - - compatible with .sfz, might use "all attack" , or "all release" to play one shots
@@ -32,6 +32,11 @@ The AUMI engine itself is:
 - - - - declares sound resources
 - - - - direct events to the sound engine
 - - - - direct events to the control engine
+[[Skin object]]
+- manages UI characteristics: 
+- - colors, 
+- - typefaces and sizes, 
+- - control layout and enabling.
 
 ## Sound Engine
 - receives events
