@@ -8,7 +8,7 @@ There are several approaches to using AUMI Together:
 
 User identity may be a roll-my-own version or leverage identity that's needed from third party conferencing services. 
 
-When used independently, there's no need for a User to identify themself. AUMI Together may use cookies to preserve the previous session, but that would not be associated with a user, but rather a browser session. [[AUMI Together Setups]] may be snapshotted and named and tagged for session use and sharing.
+When used independently, there's no need for a User to identify themself. AUMI Together may use cookies to preserve the previous session, but that would not be associated with a user, but rather a browser session. [[Setup objects]] may be snapshotted and named and tagged for session use and sharing.
 
 ## User groups
 A user identity is always associated with group, rather like POSIX filesystem groups. Access to sessions is maintained in a similar way.
