@@ -33,8 +33,7 @@ The AUMI engine itself is:
 - - - - direct events to the sound engine
 - - - - direct events to the control engine
 
-## Skins \
-[[Skin object]]
+## Skins [[Skin object]]
 
 - manages UI characteristics: 
 - - colors, 
@@ -43,8 +42,8 @@ The AUMI engine itself is:
 - manages play screen UI as well (as created by the layout engine)
 - - cursors, sound boxes, background
 
-## Sound Engine \
- [[AUMI Synth]]
+## Sound Engine [[AUMI Synth]]
+
 - receives events
 - - enter event puts a sound in start state
 - maintains a list of playing sounds so they can be removed, transposed or otherwise modulated
@@ -59,8 +58,7 @@ The AUMI engine itself is:
 - selector for Setups
 - selector for Session Control
 
-## Camera Module \
-[[Camera object]]
+## Camera Module [[Camera object]]
 
 - video source choices
 - - cameras and virtual cameras
@@ -80,8 +78,7 @@ This MAY be how we manage relative movement, the idea of which is to use the rel
 - tracker region of interest: screen sees all video, tracker only sees ROI, which MAY actually track content
 - "center is interesting" blur edges
 
-## Layout "Looks" Engine \
-[[Looks object]]
+## Layout "Looks" Engine [[Looks object]]
 
 Macros can lay out areas which can then be manually moved and sized. Setups store the complete customized parms for each area.
 It understands the mapping of an area onscreen to a sound id.
@@ -119,24 +116,21 @@ It understands the mapping of an area onscreen to a sound id.
 - - - affine
 - - - quad edge placement
 
-## Sound order (organization) \
-[[SoundOrder object]]
+## Sound order (organization) [[SoundOrder object]]
+
 The UI will need to be more sophisticated than currently, with sound previews and the like. 
 
 
--  this is an ordered set of sound resources into "slots"
+- this is an ordered set of sound resources into "slots"
 - now has a concept of sound pool and serially ordered slots. The pool is the list of samples, built in silences, or generated sounds (!) which may be taken from an AUMIInst or better, a sforzando file. I'm hoping to transition AUMIInsts to sforzando. The sounds may themselves be round -robinned. It may also be MIDI notes (channel  + number) with no audio data. Note number is not longer done my naming convention.
 ideally, the sample would have a frequency associated with it that we convert to MIDI note and channel. 
 - even more radically, sounds from different "instruments" can now share the screen. 
-
-- **POOLS**: \
-[[SoundPool object]]
+- **POOLS**: [[SoundPool object]]
 - sound POOL may be "silences" that are used for MIDI
 - - POSSIBLE image for each sound [see: layout]
 - - image could be pixel or svg vector?
 - - POSSIBLE: melodic sound pool generates missing 12EDO notes. That might actually be part of an instrument builder app.
-- **SLOTS:** \
-[[SoundSlot object]]
+- **SLOTS:** [[SoundSlot object]]
 - a slot is associated with a MIDI Note [which might actually be extended beyond 0-16 channel 0-127 Note Number]
 - ordered with scale-building macros, taking base note and scale type.
 - can import from multiple sound sources
@@ -151,8 +145,7 @@ ideally, the sample would have a frequency associated with it that we convert to
 - POSSIBLE implicit volume and pan
 - POSSIBLE looping? might be a global parameter, like cutoff.
 
-## Timing \
-[[Timing object]]
+## Timing [[Timing object]]
 
 Timing is really the synthesizer action queue.
 From a gestural event, the queue actions are given times and parameters
