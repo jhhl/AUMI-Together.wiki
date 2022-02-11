@@ -1,6 +1,6 @@
 # AUMI TOGETHER
 
-* [[Descriptions and Documents|Documents]]
+* [[Descriptions and Documents|Documents]] including Equipment lists
 * [[Development Timeline| Timeline]]
 * [[Rensselaer Actions|Rensselaer]]
 * [[Personnel and Contacts|Personnel]]
