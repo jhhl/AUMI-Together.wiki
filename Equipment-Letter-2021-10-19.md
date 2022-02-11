@@ -52,4 +52,16 @@ BH #SASMT220NZSA • MFR #SM-T220NZSAXAR
 https://www.bhphotovideo.com/c/product/1639809-REG/samsung_sm_t220nzsaxar_8_7_tab_a7_lite.html
 $159.99
 
+***
+
 The NAS won't be ordered because for some reason RPI thought it was a security risk??? but two 4Tb drives are being ordered and I'll buy a NAS to plug them into.
+
+Unpopulated NAS: Synology:
+https://www.bhphotovideo.com/c/product/1551924-REG/synology_2_bay_nas_diskstation_ds220j.html/overview
+$189.99
+Or
+TerraMaster NAS
+https://www.bhphotovideo.com/c/product/1501783-REG/terramaster_f2_210_2_bay_nas_quad_core.html/overview
+$159.99
+
+
