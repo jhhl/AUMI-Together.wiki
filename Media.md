@@ -6,7 +6,10 @@
 * Together is 28 pt, stroke is #000000 aka #000 , 10 Pixels in a 1024x1024 icon
 * Official text Red is #E00020 aka #E02
 * Official Yellow (Egg) is #F38A00 diffuse #FFDA00 specular #FFD960
-* eight pointed star
+* Array of rectangles like a conference screen
+
+![AUMI Together grid icon 256x256](https://user-images.githubusercontent.com/4635997/154742297-a3936bc0-ce8e-47ed-89a7-71d639f93699.jpeg)
+
 
 
 # Names / Taglines
