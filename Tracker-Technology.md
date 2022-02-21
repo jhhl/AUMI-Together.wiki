@@ -33,5 +33,6 @@ These configurations should be maintained in a database like the color tracker d
 
 ---
 Technology links:
-[Tensorflow in JS](https://www.tensorflow.org/js/tutorials)
-[Optical Flow in JS](https://vaibhaw-vipul.medium.com/tracking-motion-without-neural-networks-6370445e0b27)
+
+-  [Tensorflow in JS](https://www.tensorflow.org/js/tutorials)
+-  [Optical Flow in JS](https://vaibhaw-vipul.medium.com/tracking-motion-without-neural-networks-6370445e0b27)
