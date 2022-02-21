@@ -31,4 +31,7 @@ Each tracker will need specialized parameters, which can change between tracks. 
 Some trackers need a configuration phase (color, gesture, face rec) which is different from realtime processing parameters. 
 These configurations should be maintained in a database like the color tracker does. The database needs full CRUD support and may be hosted in the cloud (?) or just locally in the cache. Tracker Configs should be able to be shared and imported/exported.
 
-
+---
+Technology links:
+[Tensorflow in JS](https://www.tensorflow.org/js/tutorials)
+[Optical Flow in JS](https://vaibhaw-vipul.medium.com/tracking-motion-without-neural-networks-6370445e0b27)
