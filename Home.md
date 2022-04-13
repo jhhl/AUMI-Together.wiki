@@ -6,6 +6,7 @@
 * [[Rensselaer Actions|Rensselaer]]
 * [[Personnel and Contacts|Personnel]]
 * [[Media and Branding|Media]]
+* [[Hardware]]
 * [[Technology Philosophy]]
 * [[Technology outline]]
 * [[Technology Tools]]
