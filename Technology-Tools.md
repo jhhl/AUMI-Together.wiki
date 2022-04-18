@@ -7,4 +7,5 @@
 - [[Conference software]]
 - [[Tracker Technology]] javascript and elsewhere
 - [[Accessibility Frameworks]]
+- [[Web Assembly]]
 
