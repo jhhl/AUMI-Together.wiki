@@ -9,3 +9,7 @@ ALLYABLE OFFERS A FAST, EASY, AFFORDABLE APPROACH TO GLOBAL COMPLIANCE
 * Complies with ISO 27001 and GDPR/CCPA
 
 https://allyable.com
+
+### Accessibility tools:
+
+Look-see plugin : [https://www.look-see.com/](https://www.look-see.com/)
