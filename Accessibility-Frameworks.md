@@ -11,5 +11,6 @@ ALLYABLE OFFERS A FAST, EASY, AFFORDABLE APPROACH TO GLOBAL COMPLIANCE
 https://allyable.com
 
 ### Accessibility tools:
-
+via Brandon Kindred @ linkedin
+`Hi Brandon: I'm starting a project that I hope to have several web based front ends to, in order to accommodate a wide range of abilities accessing the live, realtime music improv software.  There are some UI techniques I'm trying to come up with to lessen friction for people who really need the UI to be as simple as possible, but also be able to swap from an interactive playing interface to a control interface, and once in that control interface, to make it possible to keep it simple  while presenting a large bunch of menu-like choices. Imagine that the only UI input you have is derived from a not super-accurate mouse hover. Also, I want this to be a PWA, so AI - if any - must be fairly simple and run completely in the browser.  http://aumiapp.com`
 Look-see plugin : [https://www.look-see.com/](https://www.look-see.com/)
