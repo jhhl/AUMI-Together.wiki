@@ -1,0 +1,7 @@
+# Audio Tools and Sound Libraries
+
+a pretty good multi=platform audio resource is JUCE.
+I can install it (it has its own development environment), but we'd probably need a license. 
+JUCE would give AUMI Together a little more than cross platform native support:
+also be available as an audio plugi, for instance.
+
