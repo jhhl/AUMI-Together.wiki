@@ -8,3 +8,6 @@ also be available as an audio plugi, for instance.
 Compose from JetBrains: (via Phil Burk) [https://www.jetbrains.com/lp/compose-mpp/](https://www.jetbrains.com/lp/compose-mpp/)
 Kind of multiplatform, but not iOS and not Plug-innable. Not really music oriented.
 
+Capacitor! [https://github.com/ionic-team/capacitor](https://github.com/ionic-team/capacitor) might actually be what I need. 
+
+
