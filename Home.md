@@ -9,6 +9,7 @@
 * [[Hardware]]
 * [[Technology Philosophy]]
 * [[Technology outline]]
+* [[WebWorker structure]]
 * [[Technology Tools]]
 * [[User Workflows]]
 
