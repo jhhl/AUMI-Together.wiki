@@ -35,8 +35,8 @@ These configurations should be maintained in a database like the color tracker d
 I want to add in a gesture tracker that would actually be simpler than the usual detect limbs, train on limb movement sequences.
 The goal is to associate a gesture (or position, at first) with a sound box id (which is basically the sound file of an instrument, but may be abstracted if we have round robining or other sound production methods). Either that, or an even more basic "associate it with the cursor being at X,Y". So:
 
-- clear previous training (x on screen?)
-- get into configure mode (double click a spot on the screen)
+- clear previous training (x on screen?) and get into configure mode
+-  double click a spot on the screen - variant: double click a sound box.
 - screen gives a countdown clock  to get into position
 - when time runs out, 5 seconds of images are captured
 - the roughly 50-150 frame images are transformed in two ways:
@@ -63,9 +63,10 @@ Triple click or checkmark gesture ends training, this can be saved (with a name 
 
 Real training would also train on false images as well: no coordinate here with high confidence!
 
-At run time,
-The image needs to undergo the same cheapening process and then run through the list of patterns to find the best match.
-The trick is to do the pattern matching efficiently. Fuxzziness is built into the cheapening and the model ranges, so there must be an exact hit. 
+At run time, the image needs to undergo the same cheapening process and then run through the list of patterns to find the best match.
+The trick is to do the pattern matching efficiently. Fuzziness is built into the cheapening and the model ranges, so there must be an exact hit. Poor matches will not move the cursor that way you can move from one gesture to another. Confidence is based on matches vs. set size. 
+ Another trick would be to average the results based on confidence levels. That's something like Wekinator. 
+
 
 ---
 Technology links:
