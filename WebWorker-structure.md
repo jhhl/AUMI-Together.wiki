@@ -15,6 +15,11 @@ For instance there might be a message to clear dependent queues and then clear t
 
 Right now Webworkers can only pass unstructured data. While objects can be converted to JSON, it might be good to check out Google protocol buffer format. [Here's some docs](https://github.com/protocolbuffers/protobuf/releases/tag/v3.0.0)
 
+There'll be a flow of messages from the frame source [which will not only be cameras, but movies and eventually network video] 
+those frames will be listened to by the trackers. The touch/mouse tracker will run in  parallel with video trackers.
+
+The new motion / gesture tracker could be using "brains.js" https://github.com/BrainJS/brain.js#examples
+
 
 
  
