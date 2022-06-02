@@ -31,6 +31,42 @@ Each tracker will need specialized parameters, which can change between tracks. 
 Some trackers need a configuration phase (color, gesture, face rec) which is different from realtime processing parameters. 
 These configurations should be maintained in a database like the color tracker does. The database needs full CRUD support and may be hosted in the cloud (?) or just locally in the cache. Tracker Configs should be able to be shared and imported/exported.
 
+### Gesture tracker
+I want to add in a gesture tracker that would actually be simpler than the usual detect limbs, train on limb movement sequences.
+The goal is to associate a gesture (or position, at first) with a sound box id (which is basically the sound file of an instrument, but may be abstracted if we have round robining or other sound production methods). Either that, or an even more basic "associate it with the cursor being at X,Y". So:
+
+- clear previous training (x on screen?)
+- get into configure mode (double click a spot on the screen)
+- screen gives a countdown clock  to get into position
+- when time runs out, 5 seconds of images are captured
+- the roughly 50-150 frame images are transformed in two ways:
+- - color to rgb4, like color tracker. This might also be normalized to compensate for light levels.
+- - actual geometry is warped like a fisheye with more info in the center,  making a 64z64 (say) guide image 
+- the set of images is turned into 64x64=4096 x,y, rgb4 bitmaps strings. If there's not much variation, or it's dark, the match matrix coordinate's value is set to 000. That said, surrounded 0's are filled in with a median value, or not even stored.
+
+the storage format could be:
+```
+ x,
+ y,
+ array: [
+ 64x64 coord, (might be x<<6+y), rgb4 bitmap [512 bytes],
+ 64x64 coord, rgb4 bitmap
+]
+```
+or the color ranges may be small enough that simple rgb4-style code strings would do. 
+
+Repeat to train on other coordinates. thus:
+there's an array of `trained map -> coordinate` pairs.
+Now, can this be indexed in a meaningful way? possibly, 
+
+Triple click or checkmark gesture ends training, this can be saved (with a name though) like the color sets.
+
+Real training would also train on false images as well: no coordinate here with high confidence!
+
+At run time,
+The image needs to undergo the same cheapening process and then run through the list of patterns to find the best match.
+The trick is to do the pattern matching efficiently. Fuxzziness is built into the cheapening and the model ranges, so there must be an exact hit. 
+
 ---
 Technology links:
 
