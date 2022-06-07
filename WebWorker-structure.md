@@ -19,6 +19,14 @@ There'll be a flow of messages from the frame source [which will not only be cam
 those frames will be listened to by the trackers. The touch/mouse tracker will run in  parallel with video trackers.
 
 The new motion / gesture tracker could be using "brains.js" https://github.com/BrainJS/brain.js#examples
+When AUMI T goes networked, another worker will provide the network composite video and audio streams 
+
+# List of Workers:
+## Frame Worker
+### Camera Frame Worker
+### Movie Frame Worker
+## Tracker Worker
+### there are subclasses
 
 
 
