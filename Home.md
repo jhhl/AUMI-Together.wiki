@@ -11,7 +11,7 @@
 * [[Technology outline]]
 * [[WebWorker structure]]
 * [[Technology Tools]]
-* [[Networking Technology]] for the virtual improve sessions
+* [[Networking Technology]] for the virtual conferenced improv sessions
 * [[User Workflows]]
 
 
