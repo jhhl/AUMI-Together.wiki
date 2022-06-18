@@ -15,6 +15,7 @@ another way would be for all that synthesis to be done locally, in which case, a
 
 
 ## Client side
+
 * establishing identity
 * * identities can request to be established
 * * it might be that they have to be associated with at least one improv group
@@ -28,6 +29,7 @@ another way would be for all that synthesis to be done locally, in which case, a
 * out of band chat/audio chat
 
 ##Investigate
+
 Zoom has a new app making thing which may be used to build a Zoom-based framework for AUMI Together
 [JumpStart](https://developers.zoom.us/tools/jumpstart/start)
 
