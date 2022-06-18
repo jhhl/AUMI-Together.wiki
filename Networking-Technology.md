@@ -28,7 +28,7 @@ another way would be for all that synthesis to be done locally, in which case, a
 * metadata transmission of gesture info as opposed to sending audio
 * out of band chat/audio chat
 
-##Investigate
+## Investigate
 
 Zoom has a new app making thing which may be used to build a Zoom-based framework for AUMI Together
 [JumpStart](https://developers.zoom.us/tools/jumpstart/start)
