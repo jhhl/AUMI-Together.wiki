@@ -76,4 +76,4 @@ Technology links:
 - [Face tracking JS](https://justadudewhohacks.github.io/face-api.js/docs/index.html)
 - [JS image tools](http://camanjs.com/)
 - [Brain.js](https://github.com/BrainJS/brain.js)
-
+- [ML Web's Javascript](https://mlweb.loria.fr/demos/mljs-tutorial.html)
