@@ -9,3 +9,6 @@ Chief among these are:
 The Jekyll source turns into a "Site" and a few other projects. 
 It can also convert a number of existing formats.
 
+There is also the [Wiki to PDF converter](https://github.com/yakivmospan/github-wikito-converter) (also does HTML)
+
+
