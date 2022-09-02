@@ -4,8 +4,8 @@ For years, the Instructions were just one very large HTML file with associated i
 
 The Instructions are being rewritten to break it up into tiny "blocks", in order that it can be turned into short videos or explained as screenshots.
 
-These short videos can be referred to on How To Do It pages. See how the Adaptive Design people do it:
-[https://www.youtube.com/playlist?list=PLMCLxiJRz0nXehXfpCoTwNpUVkvp9Cl-p](https://www.youtube.com/playlist?list=PLMCLxiJRz0nXehXfpCoTwNpUVkvp9Cl-p)
+These short videos can be referred to on How To Do It pages. 
+[See how the Adaptive Design people do it.](https://www.youtube.com/playlist?list=PLMCLxiJRz0nXehXfpCoTwNpUVkvp9Cl-p)
   The shorter "blocks" may also be able to make a better printed PDF document.
 
 ## Tutorials
