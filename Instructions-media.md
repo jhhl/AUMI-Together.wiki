@@ -41,10 +41,20 @@ Blocks themselves are JSON files. They should be in a directory named BLOCK-ID h
 ***
 
 The INTERNAL-ID list will give the official names. They are concatenated codes that roughly follow the hierarchy of the main Instructions.
-for example "INTRO","INTRO-HARDWARE","INTRO_SOFTWARE","INTRO-STAGING", "INST-USER", "INST-ORDER", "INST-LOOPS","INST-MORE","LEGAL"
+For example 
+
+- "INTRO" 
+- "INTRO-HARDWARE"
+- "INTRO_SOFTWARE" 
+- "INTRO-STAGING"
+- "INST-USER"
+- "INST-ORDER"
+- "INST-LOOPS"
+- "INST-MORE"
+- "LEGAL"
 etc.
-This may be turned into 2 letter codes or something.
-The full list of blocks, by BLOCK-ID is on the Instructions Catalog page.
+These may be turned into 2 or 3 letter codes ( INT, INS )or something.
+The full list of blocks, by BLOCK-ID is on the [[Instructions Catalog]] page.
 
 
 
