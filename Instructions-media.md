@@ -21,6 +21,7 @@ A "Block" will be the basic unit of information. Blocks consist of
 - actual textural content
 - one or more related images, possibly organized as slides, animated gifs, or short video)
 - inline, links related Blocks (that can be harvested for an index)
+- internal notes and comments
 
 and Blocks can be organized through:
 
