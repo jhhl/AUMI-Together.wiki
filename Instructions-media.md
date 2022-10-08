@@ -11,7 +11,7 @@ This way:
 
 A "Block" will be the basic unit of information. Blocks consist of
 
-- some metadata
+- Metadata
 - - BLOCK-ID
 - - UI names (localized)
 - - UI description (localized)
@@ -45,7 +45,7 @@ For example
 
 - "INTRO" 
 - "INTRO-HARDWARE"
-- "INTRO_SOFTWARE" 
+- "INTRO-SOFTWARE" 
 - "INTRO-STAGING"
 - "INST-USER"
 - "INST-ORDER"
@@ -56,5 +56,21 @@ etc.
 These may be turned into 2 or 3 letter codes ( INT, INS )or something.
 The full list of blocks, by BLOCK-ID is on the [[Instructions Catalog]] page.
 
+***
+
+#Nomenclature#
+
+- **Blocks** concentrate on one aspect of a feature that are gathered into **Subjects**
+- **Subjects** are gathered into **Features**
+- **Features** are gathered into **Topics**
+- and all the **Topics** combined are the **Document**.
+
+Example:
+
++ LOOKS are a Topic
++ + LAYOUT is a Feature
++ + + OVERVIEW is a Subject
++ + + TYPES is a Subject
++ + + + GRID is a Block : LOOKS-LAYOUT-TYPES-GRID is the BLOCK-ID
 
 
