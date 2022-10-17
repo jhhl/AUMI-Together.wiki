@@ -68,12 +68,11 @@ At run time, the image needs to undergo the same cheapening process and then run
 The trick is to do the pattern matching efficiently. Fuzziness is built into the cheapening and the model ranges, so there must be an exact hit. Poor matches will not move the cursor that way you can move from one gesture to another. Confidence is based on matches vs. set size. 
  Another trick would be to average the results based on confidence levels. That's something like Wekinator. 
 
-Here is a hand tracking ML tracker: [https://github.com/handtracking-io/yoha](https://github.com/handtracking-io/yoha)
 ---
 ### Adaptive Color Tracker.
 
 This is a color tracker that may still use the rgb4 4096 color system , but analyze the scene as a histogram and choose the tracking color automatically OR present a choice rather than the sometimes clumsy "picks a set of colors off the screen" method in use now. 
-the histogram would replace the video image, which should have the tracking object in it. It would actually combine histograms from several seconds of video because lighting on the tracking object is so inconsistent. The histogram will probably be 2D in pseudo hsv space even though rgb4 is in rgb space. Selecting a peak (or blob) would automatically propagate the color set to the related colors in that peak. 
+the histogram would replace the video image, which should have the tracking object in it. It would actually combine histograms from several seconds of video because lighting on the tracking object is so inconsistent. The histogram will probably be 2D in pseudo HSV space even though rgb4 is in RGB space. Selecting a peak (or blob) would automatically propagate the color set to the related colors in that peak. 
 It may even have color names to click on that would seek the peak nearest that color and get the color set from that. 
 
 This may need a prototype to see if this makes sense. The color set could be in a kind of HSV4 mapping if that makes sense, although it didn't work too well last I tried it. 
@@ -87,3 +86,4 @@ Technology links:
 - [JS image tools](http://camanjs.com/)
 - [Brain.js](https://github.com/BrainJS/brain.js)
 - [ML Web's Javascript](https://mlweb.loria.fr/demos/mljs-tutorial.html)
+- [Here is a hand tracking ML tracker:](https://github.com/handtracking-io/yoha)
