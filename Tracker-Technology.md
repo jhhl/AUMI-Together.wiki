@@ -32,6 +32,7 @@ Some trackers need a configuration phase (color, gesture, face rec) which is dif
 These configurations should be maintained in a database like the color tracker does. The database needs full CRUD support and may be hosted in the cloud (?) or just locally in the cache. Tracker Configs should be able to be shared and imported/exported.
 
 ### Gesture tracker
+
 I want to add in a gesture tracker that would actually be simpler than the usual detect limbs, train on limb movement sequences.
 The goal is to associate a gesture (or position, at first) with a sound box id (which is basically the sound file of an instrument, but may be abstracted if we have round robining or other sound production methods). Either that, or an even more basic "associate it with the cursor being at X,Y". So:
 
@@ -66,8 +67,11 @@ Real training would also train on false images as well: no coordinate here with 
 At run time, the image needs to undergo the same cheapening process and then run through the list of patterns to find the best match.
 The trick is to do the pattern matching efficiently. Fuzziness is built into the cheapening and the model ranges, so there must be an exact hit. Poor matches will not move the cursor that way you can move from one gesture to another. Confidence is based on matches vs. set size. 
  Another trick would be to average the results based on confidence levels. That's something like Wekinator. 
+
+Here is a hand tracking ML tracker: [https://github.com/handtracking-io/yoha](https://github.com/handtracking-io/yoha)
 ---
 ### Adaptive Color Tracker.
+
 This is a color tracker that may still use the rgb4 4096 color system , but analyze the scene as a histogram and choose the tracking color automatically OR present a choice rather than the sometimes clumsy "picks a set of colors off the screen" method in use now. 
 the histogram would replace the video image, which should have the tracking object in it. It would actually combine histograms from several seconds of video because lighting on the tracking object is so inconsistent. The histogram will probably be 2D in pseudo hsv space even though rgb4 is in rgb space. Selecting a peak (or blob) would automatically propagate the color set to the related colors in that peak. 
 It may even have color names to click on that would seek the peak nearest that color and get the color set from that. 
