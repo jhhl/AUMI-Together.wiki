@@ -7,6 +7,7 @@ Once AUMI Together is robust, it can start doing the tech to hook into a network
 * there are hosts and co-hosts (can take over for hosts) and conductors with differing powers
 * a host enables participants and manages who is currently participating in the group
 * a conductor controls the participants media streams: merging them in its mixer and video compositor to a tram sent to all and possibly streamed externally as well or  simply recorded. 
+* there needs to be a channel - text and maybe audio - for admins and participants to do out-of-band communication.
 
 One model for the server might be that session data is transmitted from the participants which is then used to set up server side synthesis.
 That would also include mixing by the conductor.
