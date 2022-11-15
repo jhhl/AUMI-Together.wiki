@@ -25,6 +25,11 @@ Here are all the BLOCK-IDs and what they stand for. The IDS are now all 4 chars 
 | | |SETU| | Setup| the setup subject |
 | | | |ROOM | Room| Setting up the room and lighting |
 | | | |DEVC | Devices| Setting up the devices |
+| | |PLAY|INTR|Play Intro| Introduction to playing AUMI|
+| | |PRTS|CRSR|Parts: Cursor| the Cursor|
+| | |PRTS|SNDB|Parts: Sound boxes| Sound Boxes, how they are used, how they can be customized|
+| | |PRTS|TBAR|Parts: Toolbars| context changing and instrument customizing buttons|
+
 
 
 
