@@ -22,6 +22,10 @@ Here are all the BLOCK-IDs and what they stand for. The IDS are now all 4 chars 
 | | | |EXTI| External Resources| Related AUMI Sites and social media|
 | USNG | | | | | Using | Using AUMI : Setup, simple workflows, |
 | | | | INTR | Introductory| 
+| | |SETU| | Setup| the setup subject |
+| | | |ROOM | Room| Setting up the room and lighting |
+| | | |DEVC | Devices| Setting up the devices |
+
 
 
 
