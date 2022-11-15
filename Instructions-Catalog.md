@@ -29,6 +29,12 @@ Here are all the BLOCK-IDs and what they stand for. The IDS are now all 4 chars 
 | | |PRTS|CRSR|Parts: Cursor| the Cursor|
 | | |PRTS|SNDB|Parts: Sound boxes| Sound Boxes, how they are used, how they can be customized|
 | | |PRTS|TBAR|Parts: Toolbars| context changing and instrument customizing buttons|
+| |IOPS| | |Instruments Options| things  you can change about instruments|
+| |IOPS|LOOK|INTR|Looks intro| what is the Looks dialog|
+| |IOPS|INST|INTR|Instrument intro| what is the Instruments dialog|
+| |IOPS|CMTK|INTR|Camera and Trackers intro| what is the Camera/Tracker dialog|
+| |IOPS|TMCH|INTR|Timing and Chords intro| what is the Timing/Chords dialog|
+
 
 
 
