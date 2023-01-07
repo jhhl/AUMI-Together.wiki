@@ -59,7 +59,7 @@ The full list of blocks, by BLOCK-ID is on the [[Instructions Catalog]] page.
 
 ***
 
-#Nomenclature#
+## Nomenclature
 
 - **Blocks** concentrate on one aspect of a feature that are gathered into **Subjects**
 - **Subjects** are gathered into **Features**
@@ -74,14 +74,14 @@ Example:
 + + + TYPES is a Subject
 + + + + GRID is a Block : LOOKS-LAYOUT-TYPES-GRID is the BLOCK-ID
 
-#Products
+## Products
 
 The thing corresponding to the current info is in a json file called `website.json` .
 since the web pages are built out of markdown. md has no concept of "including" or "framing",
 so that is a kind of extension. Good old links are still in md link format. but included external files need a new syntax.
 I'd suggest (this is a block's content json):
 ```
-#Name
+## Name
 description
 ***
 <<BLOCK-ID>>
