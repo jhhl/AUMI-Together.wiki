@@ -7,6 +7,8 @@
 | Prof. Sherrie Tucker | AUMI Consortium | sjtucker@ku.edu |  |http://people.ku.edu/~sjtucker/home.html||21-10-14|
 | Maura Saurat | Dept. VPR|rpi@divintech.com|Fax (855) 262-2710||RPI,<br> P.O. Box 4199,<br>Scranton, PA 18505|22-02-11|
 | RPI Procurement Services|||||Proctor's Buiding,<br> Suite 500,<br> 110 8th St. ,<br> Troy NY 12180-3590|22-0-11|
+|William Mcglothlin. | Rensselaer Apple Account holder | | | |new Apple admin| |
+
 ***
 
 There are people who should be contacted to help with resources and advice.
