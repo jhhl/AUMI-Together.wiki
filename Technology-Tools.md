@@ -11,4 +11,5 @@
 - [[Webpage Docs tools]]
 - [[JS modularity tech]]
 - [[gRPC API calls]]
+- [[WebMIDI]]
 
