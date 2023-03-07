@@ -83,6 +83,7 @@ Technology links:
 - [Tensorflow in JS](https://www.tensorflow.org/js/tutorials)
 - [Optical Flow in JS](https://vaibhaw-vipul.medium.com/tracking-motion-without-neural-networks-6370445e0b27)
 - [Face tracking JS](https://justadudewhohacks.github.io/face-api.js/docs/index.html)
+- [Another face tracker JS](https://github.com/jeeliz/jeelizFaceFilter)
 - [JS image tools](http://camanjs.com/)
 - [Brain.js](https://github.com/BrainJS/brain.js)
 - [ML Web's Javascript](https://mlweb.loria.fr/demos/mljs-tutorial.html)
