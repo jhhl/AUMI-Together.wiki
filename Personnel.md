@@ -8,6 +8,7 @@
 | Maura Saurat | Dept. VPR|rpi@divintech.com|Fax (855) 262-2710||RPI,<br> P.O. Box 4199,<br>Scranton, PA 18505|22-02-11|
 | RPI Procurement Services|||||Proctor's Buiding,<br> Suite 500,<br> 110 8th St. ,<br> Troy NY 12180-3590|22-02-11|
 |William "Jay"  Mcglothlin | Rensselaer Apple Account holder | mcglow2@rpi.edu | (518) 276-2737 | |Manager, Research Computing,<br>Apple admin for Rensselaer|23-02-08|
+|Valentina Bertolani| Researcher, Carleton|ValentinaBertolani@cunet.carleton.ca| N/A | [[Valentina Bertolani Research]]| research on archiving of post-60s experimental musics involving things like bespoke instruments and digital tools.|23-06-07|
 
 ***
 
