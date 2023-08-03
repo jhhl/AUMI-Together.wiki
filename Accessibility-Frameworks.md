@@ -1,4 +1,4 @@
-Probably won't use this, but it an give ideas about what to do.
+Probably won't use this, but it can give ideas about what to do.
 
 ALLYABLE OFFERS A FAST, EASY, AFFORDABLE APPROACH TO GLOBAL COMPLIANCE
 
@@ -18,7 +18,7 @@ Look-see plugin : [https://www.look-see.com/](https://www.look-see.com/)
 Also:
 [https://wave.webaim.org](https://wave.webaim.org) aka Wave
 
-Dos and Dont's from the Government:
+Dos and Dont's on accessibility design from the Government:
 [https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 
 Rob Fielding's reverse web proxy, which  uses AI to automatically tag uploaded media that doesn't have descriptive metadata. That is, the proxy - with it's fill text search - can help make unprocessed web content accessible by a conversational interface. 
