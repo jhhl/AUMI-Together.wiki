@@ -88,3 +88,4 @@ Technology links:
 - [Brain.js](https://github.com/BrainJS/brain.js)
 - [ML Web's Javascript](https://mlweb.loria.fr/demos/mljs-tutorial.html)
 - [Here is a hand tracking ML tracker:](https://github.com/handtracking-io/yoha)
+- [Viasge technologies](https://visagetechnologies.com/demo/) Face tracking and they also have a gaze tracker (multi platform) but $$$
