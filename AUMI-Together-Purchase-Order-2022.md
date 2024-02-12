@@ -8,3 +8,6 @@ Design, development, and programming of the Adaptive Use AUMI HR 50.00 USD 700 H
 
 
 [PO_P0300470.pdf](https://github.com/jhhl/AUMI-Together/files/8093495/PO_P0300470.pdf)
+
+New Purchase Order for 2024:
+[PO_P0338926.pdf](https://github.com/jhhl/AUMI-Together/files/14249143/PO_P0338926.pdf)
