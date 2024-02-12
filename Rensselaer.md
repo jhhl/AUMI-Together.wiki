@@ -6,6 +6,7 @@ This is a log of various items between jhhl and rpi
 |22-05-19|jhhl|Maura Sarat| First invoice AUMI-T-2022-1 for $1000 |
 |22-08-30|jhhl|Maura Sarat| Second invoice AUMI-T-2022-2 for $20000 |
 |23-01-03|jhhl|Maura Sarat /  Sheba Hargrove| Third invoice AUMI-T-2022-3 for $14000 |
+|24-01-03|jhhl|Sheba Hargrove / Lauren Marois| Fourth invoice AUMI-T-2023-1 for $10000 PO P0338926|
 
 Invoice management is through PaymentWorks.com
 
