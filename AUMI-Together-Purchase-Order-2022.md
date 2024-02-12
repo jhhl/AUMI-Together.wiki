@@ -5,8 +5,11 @@
 Procurement Services 
 
 Feb 17, 2022 P0300470
+|Product Description | Catalog No. | Size / Packaging |Unit Price| Quantity|Ext. Price |
+|-|-|-|-|-|-|
+|Design, development, and programming of the Adaptive Use AUMI| Independent Contractor| HR |50.00 USD |700 HR |35,000.00 USD|
 
-Design, development, and programming of the Adaptive Use AUMI HR 50.00 USD 700 HR 35,000.00 USD Musical Instruments (AUMI) App
+ Musical Instruments (AUMI) App
 
 
 [PO_P0300470.pdf](https://github.com/jhhl/AUMI-Together/files/8093495/PO_P0300470.pdf)
