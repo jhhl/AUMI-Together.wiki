@@ -42,7 +42,7 @@ The goal is to associate a gesture (or position, at first) with a sound box id (
 - when time runs out, 5 seconds of images are captured
 - the roughly 50-150 frame images are transformed in two ways:
 - - color to rgb4, like color tracker. This might also be normalized to compensate for light levels.
-- - actual geometry is warped like a fisheye with more info in the center,  making a 64z64 (say) guide image 
+- - actual geometry is warped like a fisheye with more info in the center,  making a 64x64 (say) guide image 
 - the set of images is turned into 64x64=4096 x,y, rgb4 bitmaps strings. If there's not much variation, or it's dark, the match matrix coordinate's value is set to 000. That said, surrounded 0's are filled in with a median value, or not even stored.
 
 the storage format could be:
