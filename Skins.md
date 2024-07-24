@@ -22,19 +22,19 @@ Naming conventions:
 |V | visible |
 |v | hidden|
  
- Relationships mean these UI elements are determined together. The visibility is just a way to make some elements disappear if they are conditionally present. That's different from disabling the control, which means it may be a possibility in a situation. Thee UI parts can also be tagged - which is more flexible thatn being hierarchical groups. 
+ Relationships mean these UI elements are determined together. The visibility is just a way to make some elements disappear if they are conditionally present. That's different from disabling the control, which means it may be a possibility in a situation. These UI parts can also be tagged - which is more flexible than being hierarchical groups. Patterns and images might tile, might be image templates that take fgcolor over bgcolor. Label text or icons is not part of the skin process. The patterns are not meant to be icons, just to be color-indifferent high contrast ways to read the button. For instance, a black and yellow striped pattern or wave pattern.
 
-| Type | Name | Relationship | Notes |
-|------|------|--------------|-------|
-|Button| sEV-edge1| A  | unselected, enabled, visible button |
-|Button| SEV-edge1| A | |
-|Button| eV-edge1| A | unenabled things are never selected |
-|Button| v-edge1| A | invisible things are neither highlighted nor selected |
+| Type | Name | Relationship | Notes | Values to be set |
+|------|------|--------------|-------| -- |
+|Button| sEV-edge1| A  | unselected, enabled, visible button | width, color |
+|Button| SEV-edge1| A | | " |
+|Button| eV-edge1| A | un-enabled things are never selected | " |
+|Button| v-edge1| A | invisible things are neither highlighted nor selected | " |
 |: - :|: - :|: - :|: - :|
-|Button| sEV-fill1| A  |  fills also go with the button edges |
-|Button| SEV-fill1| A | |
-|Button| eV-fill1| A | un enabled things are never selected |
-|Button| v-fill1| A | invisible things are neither highlighted nor selected |
+|Button| sEV-fill1| A  |  fills also go with the button edges | fgcolor, bgcolor, pattern, gradient |
+|Button| SEV-fill1| A | | " |
+|Button| eV-fill1| A | un enabled things are never selected | " |
+|Button| v-fill1| A | invisible things are neither highlighted nor selected | " |
 
 
 
