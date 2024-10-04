@@ -13,4 +13,5 @@
 - [[gRPC API calls]]
 - [[WebMIDI]]
 - [[HTML/CSS/SVG tools]]
+- [[MusiKraken web]]
 
