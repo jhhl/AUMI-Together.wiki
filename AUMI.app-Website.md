@@ -2,7 +2,7 @@
 ## DOMAIN
 LiquidWeb domain info: [https://my.liquidweb.com/domain/dashboard/aumi.app](https://my.liquidweb.com/domain/dashboard/aumi.app)
 
-The Domain expires:  6/27/2025
+The Domain expires:  6/02/2027
 
 ## HOSTING
 AUMI.app was hosted on LiquidWeb [https://my.liquidweb.com](https://my.liquidweb.com)
@@ -14,4 +14,5 @@ However, the monthly cost, $53.56 a month, was way, way too much for the service
 The idea was to have a robust site to run a pretty much full-fledged conferencing server,
 or some fancy proxies, and that's not happening any time soon. 
 
-I'm trying to point aumi.app to a site where it can be more easily and cheaply maintained!
+aumi.app points to aumiapp.com, but needs an ssl cert. [260602]
+]
